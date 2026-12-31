@@ -1,0 +1,13 @@
+reporter,partner,hs_code,year,trade_flow,trade_value,source
+Indonesia,China,1511,2024,export,512000000,SB
+Indonesia,India,1511,2024,export,368000000,SB
+Indonesia,Japan,1511,2024,export,241000000,SB
+Indonesia,Netherlands,1511,2024,export,196000000,SB
+Indonesia,Spain,1513,2024,export,88000000,SB
+Indonesia,Pakistan,1513,2024,export,64000000,SB
+Indonesia,China,1511,2024,import,233000000,SB
+Indonesia,India,1513,2024,import,74000000,SB
+Indonesia,Japan,2306,2024,import,28000000,SB
+Indonesia,Italy,1207,2023,export,41000000,SB
+Indonesia,United States,0801,2023,export,36500000,SB
+Indonesia,China,1511,2023,export,488000000,SA
